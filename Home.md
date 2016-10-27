@@ -28,5 +28,9 @@ There are 2 method supported, each has pros and cons.
  * The assumption is based on hardware / software timing which may not hold true on all systems
 
 
+# General notice / warnings
+ * PX4 trigger enable service not replying
+ * recent PX4 stack will not enable the trigger fully. [See this issue](https://github.com/PX4/Firmware/issues/5530)
+
 TBC
 
